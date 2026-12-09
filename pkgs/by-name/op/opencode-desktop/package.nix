@@ -3,7 +3,6 @@
   autoPatchelfHook,
   bun,
   copyDesktopItems,
-  darwin,
   electron_44,
   lib,
   makeBinaryWrapper,
@@ -11,9 +10,11 @@
   models-dev,
   nodejs,
   opencode,
+  rcodesign,
   stdenv,
   stdenvNoCC,
   writableTmpDirAsHomeHook,
+  zstd,
 
   commandLineArgs ? "",
 }:
@@ -26,8 +27,7 @@ stdenvNoCC.mkDerivation (finalAttrs: {
   inherit (opencode)
     version
     src
-    node_modules
-    patches
+    bunDeps
     ;
 
   __structuredAttrs = true;
@@ -47,6 +47,9 @@ stdenvNoCC.mkDerivation (finalAttrs: {
     + lib.optionalString stdenvNoCC.hostPlatform.isDarwin ''
       substituteInPlace packages/desktop/script/utils.ts \
         --replace-fail 'await $`codesign --force --sign - ''${dest}`' 'true'
+      # postFixup signs with rcodesign; codesign is unavailable in the sandbox.
+      substituteInPlace packages/desktop/electron-builder.config.ts \
+        --replace-fail 'resetAdHocDarwinSignature: true' 'resetAdHocDarwinSignature: false'
     ''
     + lib.optionalString stdenvNoCC.hostPlatform.isLinux ''
       substituteInPlace \
@@ -62,10 +65,10 @@ stdenvNoCC.mkDerivation (finalAttrs: {
     nodejs # for patchShebangs node_modules
     makeBinaryWrapper
     writableTmpDirAsHomeHook
+    zstd
   ]
   ++ lib.optionals stdenvNoCC.hostPlatform.isDarwin [
     actool
-    darwin.autoSignDarwinBinariesHook
   ]
   ++ lib.optionals stdenvNoCC.hostPlatform.isLinux [
     autoPatchelfHook
@@ -88,7 +91,18 @@ stdenvNoCC.mkDerivation (finalAttrs: {
   configurePhase = ''
     runHook preConfigure
 
-    cp -R "$node_modules"/. .
+    export BUN_INSTALL_CACHE_DIR="$(mktemp -d)"
+    tar --zstd --no-same-owner \
+      -xf "$bunDeps/bun-cache.tar.zst" \
+      -C "$BUN_INSTALL_CACHE_DIR"
+    bun install \
+      --filter './' \
+      --filter './packages/app' \
+      --filter './packages/cli' \
+      --filter './packages/desktop' \
+      --offline \
+      --frozen-lockfile \
+      --ignore-scripts
     patchShebangs node_modules
     patchShebangs packages/*/node_modules
 
@@ -125,7 +139,7 @@ stdenvNoCC.mkDerivation (finalAttrs: {
     bun run build
 
     # Package with electron-builder (unpacked directory mode)
-    cp -r "${electron.dist}" $HOME/.electron-dist
+    cp -r ${electron.dist} "$HOME/.electron-dist"
     chmod -R u+w $HOME/.electron-dist
 
     npx electron-builder --dir \
@@ -159,8 +173,8 @@ stdenvNoCC.mkDerivation (finalAttrs: {
       ''
       (lib.optionalString stdenvNoCC.hostPlatform.isDarwin ''
         mkdir -p $out/Applications $out/bin
-        mv packages/desktop/dist/mac-*/OpenCode.app "$out/Applications/OpenCode.app"
-        makeWrapper "$out/Applications/OpenCode.app/Contents/MacOS/OpenCode" $out/bin/opencode-desktop
+        mv packages/desktop/dist/mac-*/OpenCode.app $out/Applications/OpenCode.app
+        makeWrapper $out/Applications/OpenCode.app/Contents/MacOS/OpenCode $out/bin/opencode-desktop
       '')
       (lib.optionalString stdenvNoCC.hostPlatform.isLinux ''
         mkdir -p $out/opt/opencode-desktop
@@ -194,6 +208,10 @@ stdenvNoCC.mkDerivation (finalAttrs: {
   stripDebugList = lib.optionals stdenvNoCC.hostPlatform.isDarwin [
     "Applications/OpenCode.app/Contents/MacOS"
   ];
+
+  postFixup = lib.optionalString stdenv.hostPlatform.isDarwin ''
+    ${lib.getExe rcodesign} sign $out/Applications/OpenCode.app
+  '';
 
   meta = {
     description = "AI coding agent desktop client";

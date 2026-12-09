@@ -2,7 +2,9 @@
   lib,
   buildPythonPackage,
   fetchFromGitHub,
+  loguru,
   mbstrdecoder,
+  pytablewriter,
   setuptools,
   setuptools-scm,
   simplesqlite,
@@ -24,13 +26,11 @@ buildPythonPackage (finalAttrs: {
     hash = "sha256-ZGDzGfj78v8o0GvAHcP26JiJCOWPaIr2h1Lqzh5AuSg=";
   };
 
+  pythonRelaxDeps = [ "typepy" ];
+
   build-system = [
     setuptools
     setuptools-scm
-  ];
-
-  pythonRelaxDeps = [
-    "typepy"
   ];
 
   dependencies = [
@@ -39,11 +39,20 @@ buildPythonPackage (finalAttrs: {
     typepy
   ];
 
+  optional-dependencies = {
+    cli =
+      finalAttrs.passthru.optional-dependencies.dumps
+      ++ finalAttrs.passthru.optional-dependencies.logging;
+    dumps = [ pytablewriter ];
+    logging = [ loguru ];
+  };
+
   nativeCheckInputs = [
     pytestCheckHook
     simplesqlite
     sqliteschema
-  ];
+  ]
+  ++ finalAttrs.passthru.optional-dependencies.cli;
 
   pythonImportsCheck = [ "sqliteschema" ];
 

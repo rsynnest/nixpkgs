@@ -35,7 +35,7 @@ let
 in
 rustPlatform.buildRustPackage (finalAttrs: {
   pname = "vectorcraft";
-  version = "0.21.0";
+  version = "0.25.1";
 
   __structuredAttrs = true;
   strictDeps = true;
@@ -44,10 +44,10 @@ rustPlatform.buildRustPackage (finalAttrs: {
     owner = "storytold";
     repo = "vectorcraft";
     tag = "v${finalAttrs.version}";
-    hash = "sha256-jHdKEfQK+O4WnEkyRnXuQ22248H4YVbrpWfnYz1xSgs=";
+    hash = "sha256-Vv6DQ9sTsjU/U0a1eGi/utv/A/EWh/NqFJkBaj5Kjy0=";
   };
 
-  cargoHash = "sha256-YXuVyRwq8dIT/KlBv/8Bkv1p+zJtPZC01b4pYUIpD8s=";
+  cargoHash = "sha256-nUSotCsISjmmqETcFMBTMiELymQA4ZR/06iSUKi30Zw=";
 
   cargoBuildFlags = [
     "--package=vectorcraft"
@@ -71,6 +71,10 @@ rustPlatform.buildRustPackage (finalAttrs: {
   # [[patch.unused]] egui fork entries in Cargo.toml break cargo --offline in the sandbox.
   postPatch = ''
     sed -i -E '/^(egui_demo_lib|egui_inspection|egui_system_font_provider) = /d' Cargo.toml
+
+    # No upstream opt-out yet: https://github.com/storytold/craft-libs/issues/492
+    substituteInPlace apps/vectorcraft/src/main.rs \
+      --replace-fail 'app.set_startup_update_check(true);' 'app.set_startup_update_check(false);'
   '';
 
   postInstall = lib.optionalString stdenv.hostPlatform.isLinux ''

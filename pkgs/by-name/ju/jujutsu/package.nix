@@ -14,7 +14,7 @@
 
 rustPlatform.buildRustPackage (finalAttrs: {
   pname = "jujutsu";
-  version = "0.46.0";
+  version = "0.48.0";
   outputs = [
     "out"
     "doc"
@@ -24,10 +24,10 @@ rustPlatform.buildRustPackage (finalAttrs: {
     owner = "jj-vcs";
     repo = "jj";
     tag = "v${finalAttrs.version}";
-    hash = "sha256-5A443Cjlbu3+46F1Ynfu8FSOOy1yjZSgFnCbg6dMzzk=";
+    hash = "sha256-87Q+cDsedihfSwLeRjPeAdVTvgU74BmBrgiZ73NjAKs=";
   };
 
-  cargoHash = "sha256-ugqvdijwIUrvq0gEQSzAxqSnF6Ui3qBmMvk1L2TXWEE=";
+  cargoHash = "sha256-jjxp+fV/UfpZ/m8cJQPA4dH+sB8BQDjJJbjmUIq5w6U=";
 
   nativeBuildInputs = [
     installShellFiles
@@ -69,13 +69,6 @@ rustPlatform.buildRustPackage (finalAttrs: {
     "-E"
     "!test(test_build_truncated_evolution_graph)"
   ];
-
-  env = {
-    # Disable vendored libraries.
-    ZSTD_SYS_USE_PKG_CONFIG = "1";
-    LIBGIT2_NO_VENDOR = "1";
-    LIBSSH2_SYS_USE_PKG_CONFIG = "1";
-  };
 
   preBuild = ''
     mkdocs build -d $name

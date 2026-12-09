@@ -8,6 +8,7 @@
   npmHooks,
   fetchNpmDeps,
   pkg-config,
+  aws-lc,
   webkitgtk_4_1,
   libayatana-appindicator,
   libxscrnsaver,
@@ -20,7 +21,7 @@
 
 rustPlatform.buildRustPackage (finalAttrs: {
   pname = "fluux-messenger";
-  version = "0.18.1";
+  version = "0.19.0";
   __structuredAttrs = true;
 
   src = fetchFromGitHub {
@@ -28,33 +29,27 @@ rustPlatform.buildRustPackage (finalAttrs: {
     owner = "processone";
     repo = "fluux-messenger";
     tag = "v${finalAttrs.version}";
-    hash = "sha256-3hOe7pEs9QMuAX4K3SGrDRFIjpWK4PEsR3KuQVbGr9Y=";
+    hash = "sha256-FcyOi22qcU+AKw4vxJdrViJyNGvP3hMzEu72VmQdJsU=";
   };
 
   npmDeps = fetchNpmDeps {
     name = "${finalAttrs.pname}-${finalAttrs.version}-npm-deps";
     inherit (finalAttrs) src;
-    hash = "sha256-mKGzLzgMtdY09x/pHBd1R1HZbUccofl1Ho0xE1hYuMw=";
+    hash = "sha256-fYbsrAj+LJuMtmRXwdIS4iVq8AaEYlsaOtjxAAmba+I=";
   };
 
   cargoRoot = "apps/fluux/src-tauri";
 
-  # The swift-rs pin is a macOS-only workaround that Cargo.lock lists as
-  # [[patch.unused]]; fetchCargoVendor does not vendor it, so the offline
-  # build would try to fetch it.
-  postPatch = ''
-    substituteInPlace ${finalAttrs.cargoRoot}/Cargo.toml \
-      --replace-fail 'swift-rs = { git = ' '# swift-rs = { git = '
-  ''
-  + lib.optionalString stdenv.hostPlatform.isDarwin ''
+  postPatch = lib.optionalString stdenv.hostPlatform.isDarwin ''
     substituteInPlace ${finalAttrs.cargoRoot}/tauri.macos.conf.json \
-      --replace-fail 'node scripts/tauri-macos-share.mjs' 'node apps/fluux/scripts/tauri-macos-share.mjs'
+      --replace-fail 'node scripts/tauri-macos-share.mjs' 'node apps/fluux/scripts/tauri-macos-share.mjs' \
+      --replace-fail 'node scripts/tauri-macos-widgets.mjs' 'node apps/fluux/scripts/tauri-macos-widgets.mjs'
     substituteInPlace apps/fluux/scripts/tauri-macos-share.mjs \
       --replace-fail "run('/usr/bin/xcrun', ['swiftc'," "run('swiftc', [" \
       --replace-fail "run('/usr/bin/xcrun', ['lipo'," "run('lipo', ["
   '';
 
-  cargoHash = "sha256-BEhToIykuf4ZMHlYETzZ3hdaVcjbp25FLSflLawcj6s=";
+  cargoHash = "sha256-iO0hqemknilF2z0dlnYu4QDOfPzFN9t/9QmCeMyIzWQ=";
 
   nativeBuildInputs = [
     cargo-tauri.hook
@@ -68,7 +63,10 @@ rustPlatform.buildRustPackage (finalAttrs: {
     autoPatchelfHook
   ];
 
-  buildInputs = lib.optionals stdenv.hostPlatform.isLinux [
+  buildInputs = [
+    aws-lc
+  ]
+  ++ lib.optionals stdenv.hostPlatform.isLinux [
     webkitgtk_4_1
     libayatana-appindicator
     libxscrnsaver

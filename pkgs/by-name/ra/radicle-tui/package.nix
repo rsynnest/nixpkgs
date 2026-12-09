@@ -8,6 +8,7 @@
   gitMinimal,
   radicle-node,
   makeBinaryWrapper,
+  nix-update-script,
 }:
 
 rustPlatform.buildRustPackage (finalAttrs: {
@@ -62,7 +63,7 @@ rustPlatform.buildRustPackage (finalAttrs: {
     runHook postInstallCheck
   '';
 
-  passthru.updateScript = ./update.sh;
+  passthru.updateScript = nix-update-script { };
 
   meta = {
     description = "Radicle terminal user interface";
@@ -76,5 +77,6 @@ rustPlatform.buildRustPackage (finalAttrs: {
       ];
     teams = [ lib.teams.radicle ];
     mainProgram = "rad-tui";
+    problems.broken.message = "src is not fetchable due to missing canonical references for release tags, the package depends on an outdated version of libgit2, and upstream is effectively not being maintained at the moment.";
   };
 })

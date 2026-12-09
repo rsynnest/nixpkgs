@@ -1,797 +1,797 @@
 {
-  version = "153.6.0esr";
+  version = "153.8.0esr";
   sources = [
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/linux-x86_64/af/thunderbird-153.6.0esr.tar.xz";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/linux-x86_64/af/thunderbird-153.8.0esr.tar.xz";
       locale = "af";
       arch = "linux-x86_64";
-      sha256 = "59f91c685cf1aca31ca54faa9a54ea328fc4c396349efca21dca95c4312e5d8f";
+      sha256 = "a3e11b86377be28cc75b0e6574626c7bf0d599aacda05a30d3715c55ea1a0ba5";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/linux-x86_64/ar/thunderbird-153.6.0esr.tar.xz";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/linux-x86_64/ar/thunderbird-153.8.0esr.tar.xz";
       locale = "ar";
       arch = "linux-x86_64";
-      sha256 = "07b38e17cc0899f5c38bcacf284ea097191ba705924aaa654eba8dfe08cfb73c";
+      sha256 = "8c29e727241b8bbf0a6e1a8d0a31def600aef1cc1ef75599d058422347bdb599";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/linux-x86_64/ast/thunderbird-153.6.0esr.tar.xz";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/linux-x86_64/ast/thunderbird-153.8.0esr.tar.xz";
       locale = "ast";
       arch = "linux-x86_64";
-      sha256 = "2805aa350dad656d44d4c2a867558edfc74c6a11bffe8794475c194e90a7ef1f";
+      sha256 = "b4ad50852ca55e97a45c665d684c177ffdd9563411a20e07b3d42e0c7f51174d";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/linux-x86_64/be/thunderbird-153.6.0esr.tar.xz";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/linux-x86_64/be/thunderbird-153.8.0esr.tar.xz";
       locale = "be";
       arch = "linux-x86_64";
-      sha256 = "522aa13becde3ef120b15228efd27d9938edde96237bce508b22b975c5ee93d7";
+      sha256 = "d733da0852511064f10afb50ec353137be3feb3a9a64b1237b646acff1c6abdb";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/linux-x86_64/bg/thunderbird-153.6.0esr.tar.xz";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/linux-x86_64/bg/thunderbird-153.8.0esr.tar.xz";
       locale = "bg";
       arch = "linux-x86_64";
-      sha256 = "44229e050b41e27254cd4b47918f2e5d203cfdabbf577b788499775831ab5904";
+      sha256 = "8944420984ee7506547a8ba5d8f710cdf896222d8ca7f6643e418e9c3fb92fa8";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/linux-x86_64/br/thunderbird-153.6.0esr.tar.xz";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/linux-x86_64/br/thunderbird-153.8.0esr.tar.xz";
       locale = "br";
       arch = "linux-x86_64";
-      sha256 = "827e8579b5c986714aa868294a45a958d814f7312c622220e01c81c3c390e838";
+      sha256 = "6867fd264b53905f3403d191e5f2a5ca6b3b7616f463f094120ccc9d5eeb4299";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/linux-x86_64/ca/thunderbird-153.6.0esr.tar.xz";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/linux-x86_64/ca/thunderbird-153.8.0esr.tar.xz";
       locale = "ca";
       arch = "linux-x86_64";
-      sha256 = "e1919034aecea1dda13738ea3cb6e9ebcda0f56468934c83758aa3259cfb1de7";
+      sha256 = "6e27cc0f95362d7432221478a3d20fff59e781acbd43977f398ff9c283b094fa";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/linux-x86_64/cak/thunderbird-153.6.0esr.tar.xz";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/linux-x86_64/cak/thunderbird-153.8.0esr.tar.xz";
       locale = "cak";
       arch = "linux-x86_64";
-      sha256 = "a30cb039c9a16177a8231233559ff6a85a1fb7bca80378e401203a2862b3053b";
+      sha256 = "bf769aa9658ff94980ea57d85c68015dd62d2c507a6fff94e7fe887e3b1a09b1";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/linux-x86_64/cs/thunderbird-153.6.0esr.tar.xz";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/linux-x86_64/cs/thunderbird-153.8.0esr.tar.xz";
       locale = "cs";
       arch = "linux-x86_64";
-      sha256 = "e2810b807400979dc4774d88e513136c371c4f2346a85f3adfa4cf0f99ff5461";
+      sha256 = "a71ab81f960585debeed535c33075e8bbc070a40fdfa73c50b2c7fd3b302af05";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/linux-x86_64/cy/thunderbird-153.6.0esr.tar.xz";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/linux-x86_64/cy/thunderbird-153.8.0esr.tar.xz";
       locale = "cy";
       arch = "linux-x86_64";
-      sha256 = "a233f719db4ba6952bf1b6420106dbf164d295f0abe9c2015d91ce020adb2dd0";
+      sha256 = "bea5134365b0b9c08b0be59171a9f93e597ca5f32f1d6ac9fc4fe4af7caf7c7c";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/linux-x86_64/da/thunderbird-153.6.0esr.tar.xz";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/linux-x86_64/da/thunderbird-153.8.0esr.tar.xz";
       locale = "da";
       arch = "linux-x86_64";
-      sha256 = "0d00cf4040ebbef71b6478ee99c7617f3682f500116a32775b0115fd4205d4b8";
+      sha256 = "f4762ca6e23da1c47c97d8110a246ac8e74a54f6501236a5ab8464c940513a31";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/linux-x86_64/de/thunderbird-153.6.0esr.tar.xz";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/linux-x86_64/de/thunderbird-153.8.0esr.tar.xz";
       locale = "de";
       arch = "linux-x86_64";
-      sha256 = "703e66ffeb1c652434a5d4b18e5519c40785548699180fc1e64a2bcd7107b8f5";
+      sha256 = "e659197dc7f352dfa68e23b997789ba2f933c8d89fa20dc1860a87680f09301a";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/linux-x86_64/dsb/thunderbird-153.6.0esr.tar.xz";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/linux-x86_64/dsb/thunderbird-153.8.0esr.tar.xz";
       locale = "dsb";
       arch = "linux-x86_64";
-      sha256 = "7815d8c79df66fd66edd995981b634198cd906b70246f26cf8d4cfa6b85916a5";
+      sha256 = "a87056ba4c934df159658ddf7ac97056c7b34f30d693339df03a8384b59c0f02";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/linux-x86_64/el/thunderbird-153.6.0esr.tar.xz";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/linux-x86_64/el/thunderbird-153.8.0esr.tar.xz";
       locale = "el";
       arch = "linux-x86_64";
-      sha256 = "b9d801f600b597e6cd34393cb25ffa99930489e37a5bb291786fa47c912ae37d";
+      sha256 = "fb8845d727879ad2de5e3d321fead58c79ddb4ae1ea9a4af02d3685642244b08";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/linux-x86_64/en-CA/thunderbird-153.6.0esr.tar.xz";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/linux-x86_64/en-CA/thunderbird-153.8.0esr.tar.xz";
       locale = "en-CA";
       arch = "linux-x86_64";
-      sha256 = "6f76438bc9c6d9029fe35e00595217e3dd24f31b81ec2942a136bd0d031e20ff";
+      sha256 = "cfe5648f5eeb498fafdff706420cf88628bf694a0d12239898ce7985ad581286";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/linux-x86_64/en-GB/thunderbird-153.6.0esr.tar.xz";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/linux-x86_64/en-GB/thunderbird-153.8.0esr.tar.xz";
       locale = "en-GB";
       arch = "linux-x86_64";
-      sha256 = "054f82e60346380aefd58608c5b39f6c9d50432144be0cb189c52328faa140a0";
+      sha256 = "5b4433a413a20a69c65c97e0b55248be8104a56b15badce26d4db83c8a572291";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/linux-x86_64/en-US/thunderbird-153.6.0esr.tar.xz";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/linux-x86_64/en-US/thunderbird-153.8.0esr.tar.xz";
       locale = "en-US";
       arch = "linux-x86_64";
-      sha256 = "b615e9996150d64e2d520981d0088dd5d45f375bc0f153d53a682ffbac2d08f3";
+      sha256 = "1c3031bdbe4c2f48cfdbeb4827fb5d65f8dfc4d53a1f68ddc02d235df2209cb7";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/linux-x86_64/es-AR/thunderbird-153.6.0esr.tar.xz";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/linux-x86_64/es-AR/thunderbird-153.8.0esr.tar.xz";
       locale = "es-AR";
       arch = "linux-x86_64";
-      sha256 = "f26672124b5b175ba46de66ab0bb948b15a6b5edaaf6aa37421231af65cbac28";
+      sha256 = "d3e52b08403ef9fbf6a6289070daf3bf91d5742ee0a556d8c1afca488414534b";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/linux-x86_64/es-ES/thunderbird-153.6.0esr.tar.xz";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/linux-x86_64/es-ES/thunderbird-153.8.0esr.tar.xz";
       locale = "es-ES";
       arch = "linux-x86_64";
-      sha256 = "4847d974ed3cc0114e48493ce69bb1399170b650efdc432cfef87179ffe83274";
+      sha256 = "c6784e8709203c64f06d3c0faa0427eeae2e8592ac7c0d29563c14bd974dd336";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/linux-x86_64/es-MX/thunderbird-153.6.0esr.tar.xz";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/linux-x86_64/es-MX/thunderbird-153.8.0esr.tar.xz";
       locale = "es-MX";
       arch = "linux-x86_64";
-      sha256 = "7c8394629ff277a1a33ada1ba31b6761e958998793d7d865195a362fc1f7955a";
+      sha256 = "7b068aebf333b3ad0b997e17e109926edefd192dcf0ac0722a234b2e25acb611";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/linux-x86_64/et/thunderbird-153.6.0esr.tar.xz";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/linux-x86_64/et/thunderbird-153.8.0esr.tar.xz";
       locale = "et";
       arch = "linux-x86_64";
-      sha256 = "abf6ff3d66e0abc6d4e967dd08a6940c0cbd1d7975d5c84f37842907e957853f";
+      sha256 = "8f40797b7fbfeb32bf78a9bc327f52c5d65a615f26a2d67df9c37840130d10cc";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/linux-x86_64/eu/thunderbird-153.6.0esr.tar.xz";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/linux-x86_64/eu/thunderbird-153.8.0esr.tar.xz";
       locale = "eu";
       arch = "linux-x86_64";
-      sha256 = "6d8c458416652decbc8bac7918119522fe88dd9b2c8cc4d1afb5486330b605f6";
+      sha256 = "f65f35d88c775de90355e02a54db0081af74f80f449b7736ab3520930cc7175c";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/linux-x86_64/fi/thunderbird-153.6.0esr.tar.xz";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/linux-x86_64/fi/thunderbird-153.8.0esr.tar.xz";
       locale = "fi";
       arch = "linux-x86_64";
-      sha256 = "f11f1fe00ae3f069bc94f4d0528c8f201c699528ac48dbf578688db15e016159";
+      sha256 = "3c867622ef9564972e214de1c7ca0dfc49977d577ae62a6958e0a3ffc0e6d816";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/linux-x86_64/fr/thunderbird-153.6.0esr.tar.xz";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/linux-x86_64/fr/thunderbird-153.8.0esr.tar.xz";
       locale = "fr";
       arch = "linux-x86_64";
-      sha256 = "956780581647ca49466046afc693ed06b305ba3871abbe75bceae0874da60c93";
+      sha256 = "54476b1cdf602ca19cf0447ff423a7773b51042d70e3e5635549236f8cbae9c0";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/linux-x86_64/fy-NL/thunderbird-153.6.0esr.tar.xz";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/linux-x86_64/fy-NL/thunderbird-153.8.0esr.tar.xz";
       locale = "fy-NL";
       arch = "linux-x86_64";
-      sha256 = "e82e3aba183bad0be40c736df3859484162828854a97ca57eafaee2880cf663b";
+      sha256 = "383e3f958118935fb4b8663f57b2cd96a30e97bc38b5354bc38093d2b700216b";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/linux-x86_64/ga-IE/thunderbird-153.6.0esr.tar.xz";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/linux-x86_64/ga-IE/thunderbird-153.8.0esr.tar.xz";
       locale = "ga-IE";
       arch = "linux-x86_64";
-      sha256 = "3a91d44e390cf1ee83a3a78ecef6b5372eb01ace3e0546418c26e617c9f2e519";
+      sha256 = "cc0972295447763fa02208e47ff0d6d665d2a372dec036a1144900ab9cb7d4d9";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/linux-x86_64/gd/thunderbird-153.6.0esr.tar.xz";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/linux-x86_64/gd/thunderbird-153.8.0esr.tar.xz";
       locale = "gd";
       arch = "linux-x86_64";
-      sha256 = "d80faa4822bebf37b50b3bc7a98432c1cdee3c979ecab2cb69a2800bbc40b869";
+      sha256 = "e7611c59104e6ae604b4fbb2787d8f61e0a12bf6ddbdd1da40811ce0d5ee0e9c";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/linux-x86_64/gl/thunderbird-153.6.0esr.tar.xz";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/linux-x86_64/gl/thunderbird-153.8.0esr.tar.xz";
       locale = "gl";
       arch = "linux-x86_64";
-      sha256 = "4454140641dd7f9f9530cb76958abf3021811677215a8d901b1fd49a6e1dcdb5";
+      sha256 = "cf9bad850dd21cba1c5649584cf549133134a9ddd5679ac19916d743ebb8569f";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/linux-x86_64/he/thunderbird-153.6.0esr.tar.xz";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/linux-x86_64/he/thunderbird-153.8.0esr.tar.xz";
       locale = "he";
       arch = "linux-x86_64";
-      sha256 = "bc64dd10f730660b6b8f33ed956d52b8d2c3dc3fdbc94eb339a1d77da3cacbb4";
+      sha256 = "e73d5f40ad0f28e8f25945014ec09ce7709bc707168cf52fbea1793035c3f811";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/linux-x86_64/hr/thunderbird-153.6.0esr.tar.xz";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/linux-x86_64/hr/thunderbird-153.8.0esr.tar.xz";
       locale = "hr";
       arch = "linux-x86_64";
-      sha256 = "f13d235861239a1645f8b2b9becac13cd153138385f1b0307cfe7db5764a3cd6";
+      sha256 = "cf6b28e820547c40c78572fd99ddca27101bb636f698953eb6432d184995ad19";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/linux-x86_64/hsb/thunderbird-153.6.0esr.tar.xz";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/linux-x86_64/hsb/thunderbird-153.8.0esr.tar.xz";
       locale = "hsb";
       arch = "linux-x86_64";
-      sha256 = "435cc329345fd8186a0f1f536ba84cd93cbb3d478970523d588f7ab0aeaccbfd";
+      sha256 = "e2083ee0838e77ff562de020c7c775a719f4800e2438492e26e61c29ff90ab3f";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/linux-x86_64/hu/thunderbird-153.6.0esr.tar.xz";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/linux-x86_64/hu/thunderbird-153.8.0esr.tar.xz";
       locale = "hu";
       arch = "linux-x86_64";
-      sha256 = "87045dc2d1df05f18be2299a1fab5769bf38292b218f7928df465401d5d102cf";
+      sha256 = "573ed448ecc55119c7370187e3f80f040b456b276dce0892b540197075240a93";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/linux-x86_64/hy-AM/thunderbird-153.6.0esr.tar.xz";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/linux-x86_64/hy-AM/thunderbird-153.8.0esr.tar.xz";
       locale = "hy-AM";
       arch = "linux-x86_64";
-      sha256 = "36d387adb45566c92fd7f20023e64ada44485126d7b430e225a30ef34badc716";
+      sha256 = "3711f51daea165ed819131628e5d65462f6b4100d23910c51b827e5a9eb5bf2b";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/linux-x86_64/id/thunderbird-153.6.0esr.tar.xz";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/linux-x86_64/id/thunderbird-153.8.0esr.tar.xz";
       locale = "id";
       arch = "linux-x86_64";
-      sha256 = "6f8a83104f284fe8057fef974b2043334da9fa3ac5289ceab859c3891fb8b0c7";
+      sha256 = "e43c27c8acc826bbcd06e9755631204ca5c94d1b2e9a899c9a6d9c100063a61d";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/linux-x86_64/is/thunderbird-153.6.0esr.tar.xz";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/linux-x86_64/is/thunderbird-153.8.0esr.tar.xz";
       locale = "is";
       arch = "linux-x86_64";
-      sha256 = "ace40b85eeaa4bb33ee290eb16efc78f865243c98e3d53d01c01494968fd085d";
+      sha256 = "570f1caa5b012758f04673d90283a4f0b9091c40c87b96b03e4b4c2ba7aff455";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/linux-x86_64/it/thunderbird-153.6.0esr.tar.xz";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/linux-x86_64/it/thunderbird-153.8.0esr.tar.xz";
       locale = "it";
       arch = "linux-x86_64";
-      sha256 = "c122c6cdb0c2a4d08d3b3d15f2401daaa854992cf6637abb6f372482ae559b46";
+      sha256 = "10f19bebe39bae482155c0421545610259e72d468f8df61640deb0c56d2c2c57";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/linux-x86_64/ja/thunderbird-153.6.0esr.tar.xz";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/linux-x86_64/ja/thunderbird-153.8.0esr.tar.xz";
       locale = "ja";
       arch = "linux-x86_64";
-      sha256 = "78c2a8f4c57d0d97e04e4cca274f7308a8fb7218f1e654cabdbce06a52d060a9";
+      sha256 = "e77818618fcddefc8303a47b76f97803ff911689f233c91e2a9405e69b5b845a";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/linux-x86_64/ka/thunderbird-153.6.0esr.tar.xz";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/linux-x86_64/ka/thunderbird-153.8.0esr.tar.xz";
       locale = "ka";
       arch = "linux-x86_64";
-      sha256 = "477e4552e6c76a024cd5586aed2f356db6da75c6f1ad7ef9ca5f7b3aeda97df7";
+      sha256 = "fe88c0f4b8438cc443ae87904f5526e7b4fa87f42ab13612df95818c21f4b686";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/linux-x86_64/kab/thunderbird-153.6.0esr.tar.xz";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/linux-x86_64/kab/thunderbird-153.8.0esr.tar.xz";
       locale = "kab";
       arch = "linux-x86_64";
-      sha256 = "6eb44577a56ed74373086995f8c71b7fd08ae4137889cbae80ff23d91cd8756d";
+      sha256 = "93da3789cf756dd3ec9c14df6d9b70509418112404e59b16b40cae402fc6a53f";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/linux-x86_64/kk/thunderbird-153.6.0esr.tar.xz";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/linux-x86_64/kk/thunderbird-153.8.0esr.tar.xz";
       locale = "kk";
       arch = "linux-x86_64";
-      sha256 = "c1aacf8db6405eab750b48cb27a1d461556f2c6bcf8ab8c01088f6fb4a9d1a7b";
+      sha256 = "634810d9719661166c6d66e082d059fbcca7c8c7a1af8b057f1a0be59cc9d87b";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/linux-x86_64/ko/thunderbird-153.6.0esr.tar.xz";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/linux-x86_64/ko/thunderbird-153.8.0esr.tar.xz";
       locale = "ko";
       arch = "linux-x86_64";
-      sha256 = "a9c114f45dcb27277c757206d2fad8e11f33d67e89f44c4d69568615ca009d41";
+      sha256 = "87a141cb011b11eb1d5af4344a19b060dca162913c0860e14c94bd2697da14ce";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/linux-x86_64/lt/thunderbird-153.6.0esr.tar.xz";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/linux-x86_64/lt/thunderbird-153.8.0esr.tar.xz";
       locale = "lt";
       arch = "linux-x86_64";
-      sha256 = "02d21f55cffb3c85aa9ffbc3690808588f90259ef8f36a6ccf2e7829c39ec342";
+      sha256 = "a8b3ab2787221b4bcbd5989160092f40d8c28c5037ee8f71c727265beae069b0";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/linux-x86_64/lv/thunderbird-153.6.0esr.tar.xz";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/linux-x86_64/lv/thunderbird-153.8.0esr.tar.xz";
       locale = "lv";
       arch = "linux-x86_64";
-      sha256 = "1ad8791549b6169db5dfa037bb4dff1006cd818042164fa0f612b2c65b2881c0";
+      sha256 = "a932e34f57df0a59abe2d631148d31f6459ed06948de7803e2e01268dd3983e5";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/linux-x86_64/ms/thunderbird-153.6.0esr.tar.xz";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/linux-x86_64/ms/thunderbird-153.8.0esr.tar.xz";
       locale = "ms";
       arch = "linux-x86_64";
-      sha256 = "af6609636ceae99ae77892f7564268279e84436f37700044c5388e1e8195a299";
+      sha256 = "a22fa1f174027db25dc59bac1abaa706e76ea56d8028d1ba41cb9a2de4878b6e";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/linux-x86_64/nb-NO/thunderbird-153.6.0esr.tar.xz";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/linux-x86_64/nb-NO/thunderbird-153.8.0esr.tar.xz";
       locale = "nb-NO";
       arch = "linux-x86_64";
-      sha256 = "bd40a1b2d9cb4e7d5e25e5a44e974537aaba738489886f5639334cbfbb82bc14";
+      sha256 = "dcf988710d1aff9d63ef48fe12e83ba57432e61092e6a90152060ccaed0ed6e9";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/linux-x86_64/nl/thunderbird-153.6.0esr.tar.xz";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/linux-x86_64/nl/thunderbird-153.8.0esr.tar.xz";
       locale = "nl";
       arch = "linux-x86_64";
-      sha256 = "bbe516f9b4c92d6ebe6eebcc1d43f17a497cfde36ec6ae6cbbe9e83c046374b6";
+      sha256 = "efce8420491f2cca85f77dd3be03ea0feec6fdded999ce42fcda256ea47e4e22";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/linux-x86_64/nn-NO/thunderbird-153.6.0esr.tar.xz";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/linux-x86_64/nn-NO/thunderbird-153.8.0esr.tar.xz";
       locale = "nn-NO";
       arch = "linux-x86_64";
-      sha256 = "e5c007d0a66c2ac847600214849c3c2c56f8ebac95a72802dccc9d6f01dcc8ca";
+      sha256 = "74ac142ab54d7854da0f9f80aa9877f44e2c4a263bad1564b84d7cb24b736366";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/linux-x86_64/pa-IN/thunderbird-153.6.0esr.tar.xz";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/linux-x86_64/pa-IN/thunderbird-153.8.0esr.tar.xz";
       locale = "pa-IN";
       arch = "linux-x86_64";
-      sha256 = "2fd0aab3354c9299531eaf3ff7373b222199734d9574d46667d6f03a68c166f6";
+      sha256 = "324f0f394d1fae45e764803dc5ae392cfb50c902e20f373cf78be66d950d89a3";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/linux-x86_64/pl/thunderbird-153.6.0esr.tar.xz";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/linux-x86_64/pl/thunderbird-153.8.0esr.tar.xz";
       locale = "pl";
       arch = "linux-x86_64";
-      sha256 = "fc83f8055bebad0d316c1a4193b7654a4dc673a57a0dc069d5fa5092b13f6ab6";
+      sha256 = "da97e14b75989ccb8f53a02a88dd2853c709363f2741a860f6aed33912bf4da7";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/linux-x86_64/pt-BR/thunderbird-153.6.0esr.tar.xz";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/linux-x86_64/pt-BR/thunderbird-153.8.0esr.tar.xz";
       locale = "pt-BR";
       arch = "linux-x86_64";
-      sha256 = "6fe5e5085ae03e7ae59ea6fd2c68338da7a2650cd3bafd3d86cbb2d9ae2421bd";
+      sha256 = "a9b77e835bb9e61fe27ccb20750126542e18e82ed666a471d649ad49a1220e66";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/linux-x86_64/pt-PT/thunderbird-153.6.0esr.tar.xz";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/linux-x86_64/pt-PT/thunderbird-153.8.0esr.tar.xz";
       locale = "pt-PT";
       arch = "linux-x86_64";
-      sha256 = "f0f66897d3305fb6783207e83ab1a13b07dbaa044282a7520659931f4d41ef05";
+      sha256 = "2ae6d42f08c63d4527a2511b5b0f3b314df83e61c2fa5c204f7624d6122f7f06";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/linux-x86_64/rm/thunderbird-153.6.0esr.tar.xz";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/linux-x86_64/rm/thunderbird-153.8.0esr.tar.xz";
       locale = "rm";
       arch = "linux-x86_64";
-      sha256 = "6835fb8b70bbc4bfb6d092235207dbe073950e28889e36e7fd7b2a0324d54b84";
+      sha256 = "18e994ca09e1e7b61cb6bd6acb9d455873ac105307e499d7b1d3f01878a4ffbf";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/linux-x86_64/ro/thunderbird-153.6.0esr.tar.xz";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/linux-x86_64/ro/thunderbird-153.8.0esr.tar.xz";
       locale = "ro";
       arch = "linux-x86_64";
-      sha256 = "75bbc6c094e7816ab005fd17f2247d604114d8e3edb3608c29635a6018be4ca4";
+      sha256 = "ad3a9719adcb4a7da2af7113f6a403f727de6f933c491cfe994ec96ef8533e90";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/linux-x86_64/ru/thunderbird-153.6.0esr.tar.xz";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/linux-x86_64/ru/thunderbird-153.8.0esr.tar.xz";
       locale = "ru";
       arch = "linux-x86_64";
-      sha256 = "36e38a8d7e10e738c1a0d9b13ac8e1003d7fbd97b50ffd996c526e23f317ce2c";
+      sha256 = "070af2127f6761fff3924c1fd0512b6379a36c03bcff310b2d5143c60842b35e";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/linux-x86_64/sk/thunderbird-153.6.0esr.tar.xz";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/linux-x86_64/sk/thunderbird-153.8.0esr.tar.xz";
       locale = "sk";
       arch = "linux-x86_64";
-      sha256 = "2ca14b960ebee03b53d51128bb1fb66bd9b359c2a05c8930521a11d33b467b88";
+      sha256 = "9c71edffcf6459dde6758cb401e8317c998ec5ed1c8360b9df011ca90dcff0f3";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/linux-x86_64/sl/thunderbird-153.6.0esr.tar.xz";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/linux-x86_64/sl/thunderbird-153.8.0esr.tar.xz";
       locale = "sl";
       arch = "linux-x86_64";
-      sha256 = "9f7a1aca3b48c9e81206705c360afe6a150d71eb79626ff6552c3a8dc8f5e82c";
+      sha256 = "0cc15eeadda7967e4fe2f5c06e000db852bbe9b4d70174b6e4a524e17a193a89";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/linux-x86_64/sq/thunderbird-153.6.0esr.tar.xz";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/linux-x86_64/sq/thunderbird-153.8.0esr.tar.xz";
       locale = "sq";
       arch = "linux-x86_64";
-      sha256 = "bfa9ba714fd6a8aa4e7b9ddf07288ad071afa680c10f38fa0c3d9da24b6ae320";
+      sha256 = "9dac899012900d27ce6abefd51ea506dfbcd67886f9bf9232235485496a8167c";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/linux-x86_64/sr/thunderbird-153.6.0esr.tar.xz";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/linux-x86_64/sr/thunderbird-153.8.0esr.tar.xz";
       locale = "sr";
       arch = "linux-x86_64";
-      sha256 = "edc8262665e2c46a50a4b8db2aba4ff149625218453dac3ca607eb238003a5e3";
+      sha256 = "f035ae4eaaad800403e52e41a64cd4bfbc139b868f8f0f396091c5a5ca0836a7";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/linux-x86_64/sv-SE/thunderbird-153.6.0esr.tar.xz";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/linux-x86_64/sv-SE/thunderbird-153.8.0esr.tar.xz";
       locale = "sv-SE";
       arch = "linux-x86_64";
-      sha256 = "bb2cad814a735bfff3631afc49b9e2e70dfbb0541ab48adee73f8d9495b3e2f6";
+      sha256 = "9dbc97543fc8ed406699c50484a528d18fa4a833d42398a0cda378c7ef3947f4";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/linux-x86_64/th/thunderbird-153.6.0esr.tar.xz";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/linux-x86_64/th/thunderbird-153.8.0esr.tar.xz";
       locale = "th";
       arch = "linux-x86_64";
-      sha256 = "50660681a428ddb3ae07dc7de28a671d943cbd6d263b570e1afbb0f55a5a6150";
+      sha256 = "c00791e20d4e0345c74b47521a70408e3f61ed6fd3fab0981bb5879a9b633190";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/linux-x86_64/tr/thunderbird-153.6.0esr.tar.xz";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/linux-x86_64/tr/thunderbird-153.8.0esr.tar.xz";
       locale = "tr";
       arch = "linux-x86_64";
-      sha256 = "3c34d5f76bb4ee50216eb34ee3971e701c5622dc90a7398a98468b87b9e98551";
+      sha256 = "b524b81d04227d4e202029104292dc493028e4a7226faab7354d8d1923092acf";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/linux-x86_64/uk/thunderbird-153.6.0esr.tar.xz";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/linux-x86_64/uk/thunderbird-153.8.0esr.tar.xz";
       locale = "uk";
       arch = "linux-x86_64";
-      sha256 = "8c4322c134b0fddeeec1c1e448284696fed8384f0306c5a349cc913c42f65b6d";
+      sha256 = "4104e144d910894a26102c2b17a922d5b7d1fa5a4d2732b4ebc57fda9802378a";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/linux-x86_64/uz/thunderbird-153.6.0esr.tar.xz";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/linux-x86_64/uz/thunderbird-153.8.0esr.tar.xz";
       locale = "uz";
       arch = "linux-x86_64";
-      sha256 = "1fcf2c23e308e6bb48acbffffc84e78307f47e3c5cbd133c3c663b4c7685e0a7";
+      sha256 = "7abb9f83437968a18ccee07cfab56ab016b5ae93e842ea876c72b3c62bb2c623";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/linux-x86_64/vi/thunderbird-153.6.0esr.tar.xz";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/linux-x86_64/vi/thunderbird-153.8.0esr.tar.xz";
       locale = "vi";
       arch = "linux-x86_64";
-      sha256 = "b8e08424441d4f886eb46355842be16b3fcebee85cc2c0071381052503a611e1";
+      sha256 = "7a004575d6074a8541d7bd54f87c5ad08bb415d674e3d809d4bde82da3fed938";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/linux-x86_64/zh-CN/thunderbird-153.6.0esr.tar.xz";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/linux-x86_64/zh-CN/thunderbird-153.8.0esr.tar.xz";
       locale = "zh-CN";
       arch = "linux-x86_64";
-      sha256 = "2aac8882f0d50ff5e1455f6712925ef795cadc04f41a19fd7a265a20f27b94f0";
+      sha256 = "ade3cce9ae9a489ac840b4f78ecf6bcae5538f3b3a37ee06f992d359e39cb599";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/linux-x86_64/zh-TW/thunderbird-153.6.0esr.tar.xz";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/linux-x86_64/zh-TW/thunderbird-153.8.0esr.tar.xz";
       locale = "zh-TW";
       arch = "linux-x86_64";
-      sha256 = "779563a8bf5959542c3ec726b8c27e2fcd634d72a560fbbdacc736aa8da0f650";
+      sha256 = "44830d35d17025260654df4e9e28f2b40d521c2319a35fbb05940fbc14ffa5d5";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/mac/af/Thunderbird%20153.6.0esr.dmg";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/mac/af/Thunderbird%20153.8.0esr.dmg";
       locale = "af";
       arch = "mac";
-      sha256 = "8e50392207b5e00cb05b4cdadbe005b008b644c7d3539f01d6244ae820f0550f";
+      sha256 = "3c65a702ecf9658514769ba020cee1146fdb4ce49a5c0a32e53b2455b4c63296";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/mac/ar/Thunderbird%20153.6.0esr.dmg";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/mac/ar/Thunderbird%20153.8.0esr.dmg";
       locale = "ar";
       arch = "mac";
-      sha256 = "0f695194bab333c705bba07fe72737578f5d5998d6f416f390a4b72e75003e12";
+      sha256 = "00e52489ba8d6bed70178009f26fecccf5ee47f79f642a9e714be712e0ce5c64";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/mac/ast/Thunderbird%20153.6.0esr.dmg";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/mac/ast/Thunderbird%20153.8.0esr.dmg";
       locale = "ast";
       arch = "mac";
-      sha256 = "bfe40d22d430ff751e3ce944677d62121de637dffbfd54aea1863626672f38c5";
+      sha256 = "ed1a22d047c296872d0c71568bab7faeae72235d8d86cd9d09853aff14a4341d";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/mac/be/Thunderbird%20153.6.0esr.dmg";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/mac/be/Thunderbird%20153.8.0esr.dmg";
       locale = "be";
       arch = "mac";
-      sha256 = "24d243cff776e7300ca46d7ef11c0af4247297a33236ce749db26a42843a8b47";
+      sha256 = "f1d04c8e75384f760599e3d8ebf11a598c0091dd1576c4abf81295170354955b";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/mac/bg/Thunderbird%20153.6.0esr.dmg";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/mac/bg/Thunderbird%20153.8.0esr.dmg";
       locale = "bg";
       arch = "mac";
-      sha256 = "0efe1e2fe05a0f452f4e2dc1315c3fb3186e145f682c93965964892adf7474e2";
+      sha256 = "4d0fd4d23115a9832e914954fb70eb33432753d896d714a39412dedc1ced5ead";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/mac/br/Thunderbird%20153.6.0esr.dmg";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/mac/br/Thunderbird%20153.8.0esr.dmg";
       locale = "br";
       arch = "mac";
-      sha256 = "9cfd7f5676ac8b3b8e8eb0a290f4a9d1f7539c88c3b25ce2aa7edea9bfc2fcae";
+      sha256 = "524adae7197cbef8570592655955ebadcc8957b406e82c30ddf3477116058218";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/mac/ca/Thunderbird%20153.6.0esr.dmg";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/mac/ca/Thunderbird%20153.8.0esr.dmg";
       locale = "ca";
       arch = "mac";
-      sha256 = "10566221a5ce5ccee01f58a0c446a2a0704e2d6a01cf9e55e0f77705a45cf74f";
+      sha256 = "bfdfe6b6e1bce696eb77062d93f579b17eb1c4c9210b883cfd807228c81d7cf0";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/mac/cak/Thunderbird%20153.6.0esr.dmg";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/mac/cak/Thunderbird%20153.8.0esr.dmg";
       locale = "cak";
       arch = "mac";
-      sha256 = "21b0d78efca23437fdea490de318b6e63d81d6a335fbaf19932b90a83ff1cf8b";
+      sha256 = "a2b546ee58e1c2639f01b2194140d2a18138d13ac37f6289c6cc5c5695e54543";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/mac/cs/Thunderbird%20153.6.0esr.dmg";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/mac/cs/Thunderbird%20153.8.0esr.dmg";
       locale = "cs";
       arch = "mac";
-      sha256 = "85af7c3ab57466d452d68bfd02e4861fc7e1d24a1b6f9b0a43c93b707379def9";
+      sha256 = "2fc6649b925031ee411794097d14c9cf78c90171bc65184f395451303b2ba5a6";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/mac/cy/Thunderbird%20153.6.0esr.dmg";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/mac/cy/Thunderbird%20153.8.0esr.dmg";
       locale = "cy";
       arch = "mac";
-      sha256 = "eed2565ea906ec7e83439c725546219ab4658d7fcca2151659ee69c667807687";
+      sha256 = "bb6f17eabb49b216f9539bd8b3736d3c4c2c57b809e431c9b0ca57cadccbb097";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/mac/da/Thunderbird%20153.6.0esr.dmg";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/mac/da/Thunderbird%20153.8.0esr.dmg";
       locale = "da";
       arch = "mac";
-      sha256 = "faf6ccc0dbd68ecce93375647a7044fc61e50c087ee12c168a8703b0e51c5bbf";
+      sha256 = "b70bb6d9e1f2546ff0ba50175622de81a3edd29e3425caae465a9cf3fee47bfd";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/mac/de/Thunderbird%20153.6.0esr.dmg";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/mac/de/Thunderbird%20153.8.0esr.dmg";
       locale = "de";
       arch = "mac";
-      sha256 = "e8f6b6096fb9105ade54317ecaa0166e2509913a95e9a4709f3cf0456d132583";
+      sha256 = "2374fe5863a570ba29e4164d025804f51940ed3192c21ce5a4a3b77d9abfb12c";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/mac/dsb/Thunderbird%20153.6.0esr.dmg";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/mac/dsb/Thunderbird%20153.8.0esr.dmg";
       locale = "dsb";
       arch = "mac";
-      sha256 = "4d6e88e7df3586acb486bd33f5493d1aab88eb9c50f4fea53d4f1d12ae088f6a";
+      sha256 = "b3e6bc80893bd0d3a6862e87a1002964e24c5aafc6abae6227118ca4fe754c12";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/mac/el/Thunderbird%20153.6.0esr.dmg";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/mac/el/Thunderbird%20153.8.0esr.dmg";
       locale = "el";
       arch = "mac";
-      sha256 = "cb3b8f206524d58529b402224b046b61be02656a04a45dec6557ba2fb307dd31";
+      sha256 = "f36a6c1ebba14d0b37ae00ca885d0fbf489d9c0ff1b2ca77cdb65f43c98d2ab4";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/mac/en-CA/Thunderbird%20153.6.0esr.dmg";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/mac/en-CA/Thunderbird%20153.8.0esr.dmg";
       locale = "en-CA";
       arch = "mac";
-      sha256 = "208dd450097dbfc6eab698d5b8e28c818be9af8a2f73fb088b90e3cb1fde8c88";
+      sha256 = "81fd5c4cf2c3d0d6a8b9a11824af28f156dee4bd80208968ecede2526fea5273";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/mac/en-GB/Thunderbird%20153.6.0esr.dmg";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/mac/en-GB/Thunderbird%20153.8.0esr.dmg";
       locale = "en-GB";
       arch = "mac";
-      sha256 = "447d9d2bfec2e622542386bf09ee93047193de93914e72a4e73f3c9f7877f4a1";
+      sha256 = "7f2f747171e41bca7765a1f95ea21d5323ffc63c9a4f691775e1851c27ae5eae";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/mac/en-US/Thunderbird%20153.6.0esr.dmg";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/mac/en-US/Thunderbird%20153.8.0esr.dmg";
       locale = "en-US";
       arch = "mac";
-      sha256 = "8d203501398f2af085014312c135e674286f58fd8aabd23225ed8ff33fce2d73";
+      sha256 = "9ccd4843cdc177c367cbca4866a64197551d7552c839162e26960b3f3d86a1da";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/mac/es-AR/Thunderbird%20153.6.0esr.dmg";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/mac/es-AR/Thunderbird%20153.8.0esr.dmg";
       locale = "es-AR";
       arch = "mac";
-      sha256 = "537b588d945693ab72e57b249debe4f779bf0887e519e6ce445ddf422a5f15c3";
+      sha256 = "3de978029cfdca2f88e6dcf8e7f164d6738cd3fa20db43ea5647473d7f2ee2a1";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/mac/es-ES/Thunderbird%20153.6.0esr.dmg";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/mac/es-ES/Thunderbird%20153.8.0esr.dmg";
       locale = "es-ES";
       arch = "mac";
-      sha256 = "724ca67feef62c6da3413282d956d1058816286973b0d15a7f1a0cc58cbb157e";
+      sha256 = "d1ccfbc25a32fb57ac776a85e945831ea52cedd3f52f829111c8c1b1c26fb0ef";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/mac/es-MX/Thunderbird%20153.6.0esr.dmg";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/mac/es-MX/Thunderbird%20153.8.0esr.dmg";
       locale = "es-MX";
       arch = "mac";
-      sha256 = "dcb23d2859566160de971826817f3e521b2933ad991da760ea92f383029ef425";
+      sha256 = "c1d6edfd5e51649137ee339bb1677f23ec2214fa64a7b781f99a1416c74394b5";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/mac/et/Thunderbird%20153.6.0esr.dmg";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/mac/et/Thunderbird%20153.8.0esr.dmg";
       locale = "et";
       arch = "mac";
-      sha256 = "69a2751f2dcfc68caa8cbf1b5f1a5ab7bee51df1499e625946372ff29d0b993c";
+      sha256 = "3d1eb5fb7f2419c9edf1ec9ead48d12cd401ab0a3be53ecf47e62adada4e8d0b";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/mac/eu/Thunderbird%20153.6.0esr.dmg";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/mac/eu/Thunderbird%20153.8.0esr.dmg";
       locale = "eu";
       arch = "mac";
-      sha256 = "738d5b3f796cfed5134baa7bbf46fd93d038d9395abb082c115f4fb675399d4f";
+      sha256 = "4ec48ddc73ce6be39f97201def7453053392b9c238c34a1bbaa14b1563fef78c";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/mac/fi/Thunderbird%20153.6.0esr.dmg";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/mac/fi/Thunderbird%20153.8.0esr.dmg";
       locale = "fi";
       arch = "mac";
-      sha256 = "7120eb65273575fe5fa828a2bf28850272d7f680ad40fe16cbe382e51c0f9e0c";
+      sha256 = "7cee20e044d5f036f177efa4269d8d6a0690ababd4fc9cbdcf2331f488a9ac14";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/mac/fr/Thunderbird%20153.6.0esr.dmg";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/mac/fr/Thunderbird%20153.8.0esr.dmg";
       locale = "fr";
       arch = "mac";
-      sha256 = "6be4fe84357a7698957a56059276c8e37c4837142ee248cb0aaf6906aa536c76";
+      sha256 = "087db4f416545c65d18463dba5e06b16f73ffad68d2409db4ae9596f10f81cd1";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/mac/fy-NL/Thunderbird%20153.6.0esr.dmg";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/mac/fy-NL/Thunderbird%20153.8.0esr.dmg";
       locale = "fy-NL";
       arch = "mac";
-      sha256 = "8f39d0e09fa294e1df85fd4153dbb33424a9650d00110902979cc3ade0f4170e";
+      sha256 = "d9e2361c1d703ab428190d0a91d28c77ee1c0ebb47c55e315839699c2391d0cc";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/mac/ga-IE/Thunderbird%20153.6.0esr.dmg";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/mac/ga-IE/Thunderbird%20153.8.0esr.dmg";
       locale = "ga-IE";
       arch = "mac";
-      sha256 = "ffc48b3e7f567d8dfc68143cc9505fcf9723cf3fda3a731ce7be82c3a0a3667c";
+      sha256 = "8a632bca252152baa91c2fd1906af02a94d5601e5f3c62a2d86c11d3bd6fb17f";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/mac/gd/Thunderbird%20153.6.0esr.dmg";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/mac/gd/Thunderbird%20153.8.0esr.dmg";
       locale = "gd";
       arch = "mac";
-      sha256 = "790bb1e376eebe6b93687b46e69f3bc7158889c7a0f1fea9c7fcd6be19398fd8";
+      sha256 = "11907cbac4afc7eb2492abe942e759c7217e88cc265beb1a0b32f026251a31d6";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/mac/gl/Thunderbird%20153.6.0esr.dmg";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/mac/gl/Thunderbird%20153.8.0esr.dmg";
       locale = "gl";
       arch = "mac";
-      sha256 = "1cafb08e19c237649a1d7c97070a8184953f167f8ae5ba9c8298e50b4ef29b4a";
+      sha256 = "8219b7ee629b1267acf32588eb5e6d2c30d62e513af8d73275b30d78c9d3fc07";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/mac/he/Thunderbird%20153.6.0esr.dmg";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/mac/he/Thunderbird%20153.8.0esr.dmg";
       locale = "he";
       arch = "mac";
-      sha256 = "22de4b515fc2dabc4a246cb4ab8150996639933a407ca147d507bd2cfa03b01f";
+      sha256 = "3fa5fc9cfb9c7f45f508b22ac6e7b887d3f1f57fb5de5bc62d83411b4fa92b08";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/mac/hr/Thunderbird%20153.6.0esr.dmg";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/mac/hr/Thunderbird%20153.8.0esr.dmg";
       locale = "hr";
       arch = "mac";
-      sha256 = "99880ee4cfdb300c1e55d8557ffe06b056d7a7a9e6b56dafe8267aba49c6b67f";
+      sha256 = "ec89df914fc40f4c9a03b45a772e0ba387c914b71bffc41ef66e6913f07986bd";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/mac/hsb/Thunderbird%20153.6.0esr.dmg";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/mac/hsb/Thunderbird%20153.8.0esr.dmg";
       locale = "hsb";
       arch = "mac";
-      sha256 = "9c1d1e6718f75e00e58e1c1821521533f3eb026112e4e9e24500c50fbbf4da21";
+      sha256 = "2f031b0883504111b2e723e7e11d59690308bd0c7fb66b8e2f00c4415f0e4062";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/mac/hu/Thunderbird%20153.6.0esr.dmg";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/mac/hu/Thunderbird%20153.8.0esr.dmg";
       locale = "hu";
       arch = "mac";
-      sha256 = "c910dd08122a020e04d988acb3bd7a3d67e61602cdf35eae927fbf9aef95e9ee";
+      sha256 = "a5f2d968a98193ab09dbe52358587c30920f4ec18d8da5c9df97b2d5299bd137";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/mac/hy-AM/Thunderbird%20153.6.0esr.dmg";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/mac/hy-AM/Thunderbird%20153.8.0esr.dmg";
       locale = "hy-AM";
       arch = "mac";
-      sha256 = "f2375cdf0d6dcbd08b888daf4e7062b1303b288eef1f194fbc182535ccd13e46";
+      sha256 = "87d061a5aefef8eacbb0dea9dfddde6583796cf5513740131942954b375f58f1";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/mac/id/Thunderbird%20153.6.0esr.dmg";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/mac/id/Thunderbird%20153.8.0esr.dmg";
       locale = "id";
       arch = "mac";
-      sha256 = "f0bd8ecd90aa391ad34bc8ae41393a8e37798b04c4946519671df90c869acc5d";
+      sha256 = "1e4e811db7afa5fc1d549ef3e836ae01e272dd951e1a2813a6a69ee0f0063b44";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/mac/is/Thunderbird%20153.6.0esr.dmg";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/mac/is/Thunderbird%20153.8.0esr.dmg";
       locale = "is";
       arch = "mac";
-      sha256 = "3bcdb473caa25960c65493d8461a365e88829646fb6727c8471cc208272bb2e3";
+      sha256 = "725ffe55bbabf1f5db4d43166acd305741fa65474dae4091de8f45c5d9f851f5";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/mac/it/Thunderbird%20153.6.0esr.dmg";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/mac/it/Thunderbird%20153.8.0esr.dmg";
       locale = "it";
       arch = "mac";
-      sha256 = "7de1555ea263b7043f30f210053829174e100a1439adb9c53ccbc5dc31fbdec9";
+      sha256 = "b2018038ff0fe80e14a5aef066aa5229fff12fdd635c754f10e01ccf0729a206";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/mac/ja-JP-mac/Thunderbird%20153.6.0esr.dmg";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/mac/ja-JP-mac/Thunderbird%20153.8.0esr.dmg";
       locale = "ja-JP-mac";
       arch = "mac";
-      sha256 = "d3e7dcb3960fc0f16e24edf6b6d89af71b31d373078c13805dcb4c3e35a9670a";
+      sha256 = "7a44fe9e11c773fb13b13773d0f8fa1394feeeb0a35b94475308665eab350c13";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/mac/ka/Thunderbird%20153.6.0esr.dmg";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/mac/ka/Thunderbird%20153.8.0esr.dmg";
       locale = "ka";
       arch = "mac";
-      sha256 = "f58bd40b9b39ac1a68a2880c8d9a55535de9389a66828e5c8cff967bf1a8fc94";
+      sha256 = "967f809cf89c204fadd4694269be4be554d95b1fb3c6d6a6e5f33c1a19fb79dc";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/mac/kab/Thunderbird%20153.6.0esr.dmg";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/mac/kab/Thunderbird%20153.8.0esr.dmg";
       locale = "kab";
       arch = "mac";
-      sha256 = "bdef91917160e176d1b69d55cd2b176c4aa47b601e7baaf4b29f95dd039f18a2";
+      sha256 = "27ded552babb6c2eea7c24fd0278ed911fe85a807f93c4d84fb00be42894c033";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/mac/kk/Thunderbird%20153.6.0esr.dmg";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/mac/kk/Thunderbird%20153.8.0esr.dmg";
       locale = "kk";
       arch = "mac";
-      sha256 = "0072beb9646268d5065344db02fdaa4a77f3c4cc428cc8af0c37a60e79736a7e";
+      sha256 = "57652b4a26053e6dbc5d2a47711c51afe8218b89dd7a7cafdbdeb62aaae5ed49";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/mac/ko/Thunderbird%20153.6.0esr.dmg";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/mac/ko/Thunderbird%20153.8.0esr.dmg";
       locale = "ko";
       arch = "mac";
-      sha256 = "a8e52152aa448d9a1f62dbae5632fb5da97608971337d916481895639f27b63e";
+      sha256 = "be4c1fd902bdcde01f734db0d4ec9688fa97894d2d7de675be33917026b5bb30";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/mac/lt/Thunderbird%20153.6.0esr.dmg";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/mac/lt/Thunderbird%20153.8.0esr.dmg";
       locale = "lt";
       arch = "mac";
-      sha256 = "77366ace973d09d9cfe92b04e8a7929226d35eada8d0cd61899437191acdc31d";
+      sha256 = "5d1a600ac32b28805a66e18a2b8c1df6054b9e01121e87c0febb0ed9f0755f7b";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/mac/lv/Thunderbird%20153.6.0esr.dmg";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/mac/lv/Thunderbird%20153.8.0esr.dmg";
       locale = "lv";
       arch = "mac";
-      sha256 = "ec05d03a91fa9985255692da6e6f6d581b0113415c186d9d483914535854cbe0";
+      sha256 = "2d4c0f61276ea8ff0f97ab6da4f79aaaab0aa0ad5f1b2cf3936d903c77d50cb9";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/mac/ms/Thunderbird%20153.6.0esr.dmg";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/mac/ms/Thunderbird%20153.8.0esr.dmg";
       locale = "ms";
       arch = "mac";
-      sha256 = "0c0d71151a7c713697c39d4a358fedadc9ba32e010b56de70ab7e92bcfb91185";
+      sha256 = "3d3dcffef32220c6cdc0543afdb784f53b72345441dec108109dbe0b025a5006";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/mac/nb-NO/Thunderbird%20153.6.0esr.dmg";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/mac/nb-NO/Thunderbird%20153.8.0esr.dmg";
       locale = "nb-NO";
       arch = "mac";
-      sha256 = "d5a5354edaa574f7c599df45926042b58a0f461b59157b4887c6f699fcd92e5e";
+      sha256 = "88aad4a3222fffd4461c1a73577a1eab3de73a14c6d70f1df5acc5b75f8a701b";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/mac/nl/Thunderbird%20153.6.0esr.dmg";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/mac/nl/Thunderbird%20153.8.0esr.dmg";
       locale = "nl";
       arch = "mac";
-      sha256 = "742583e21419a385b7d2e47ec00e97edc7356d66f138b5d0c06905f6cb3f2b20";
+      sha256 = "b3d6dc1f9b3e1ddc2bd2eec5fdb4e39c1c826e1294da951175497d0e6f254312";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/mac/nn-NO/Thunderbird%20153.6.0esr.dmg";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/mac/nn-NO/Thunderbird%20153.8.0esr.dmg";
       locale = "nn-NO";
       arch = "mac";
-      sha256 = "c35eef8f067de9a07fbe0ebb5b0ab2ff6d518687ce0fe24c368b3477e607fcc1";
+      sha256 = "759549cebd18a1a621c203cdfe17f96e770379ca73db3db59e23a8fa824dab2f";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/mac/pa-IN/Thunderbird%20153.6.0esr.dmg";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/mac/pa-IN/Thunderbird%20153.8.0esr.dmg";
       locale = "pa-IN";
       arch = "mac";
-      sha256 = "9b78c7a723941c77608474e040cad5d1c18425d267a2ae6d775c213a1c7b1f1b";
+      sha256 = "27c3a9a08d98e3f1261120ef6b750e72e81b3a6b24f9c97c8845fc19583ac18b";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/mac/pl/Thunderbird%20153.6.0esr.dmg";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/mac/pl/Thunderbird%20153.8.0esr.dmg";
       locale = "pl";
       arch = "mac";
-      sha256 = "39cb6c6e34941f92c9b3eddcb39e8372c289b4a47ceac6466455f0166eff6348";
+      sha256 = "a6ea66e75b284ef21fd56d54af336c3ee1a9e579261b32bf14a78c348c7d8da8";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/mac/pt-BR/Thunderbird%20153.6.0esr.dmg";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/mac/pt-BR/Thunderbird%20153.8.0esr.dmg";
       locale = "pt-BR";
       arch = "mac";
-      sha256 = "4e847d28ce8c9a5266841d3c22cf1e216b67c528e7d3bc9e5cdc4f4d8125b435";
+      sha256 = "7f24c2ffded61acc6c4af752957c8619d3b3a4fc7b240935eba5c4604d51e9dc";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/mac/pt-PT/Thunderbird%20153.6.0esr.dmg";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/mac/pt-PT/Thunderbird%20153.8.0esr.dmg";
       locale = "pt-PT";
       arch = "mac";
-      sha256 = "6d19df899b5789d956b416d661f17217d2a4d5b516545cae21c6b54c2911a319";
+      sha256 = "a452bfa8a60a4ab84d62c50494bf5f0d088d2fca510d0e300b5480bcf9f157d3";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/mac/rm/Thunderbird%20153.6.0esr.dmg";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/mac/rm/Thunderbird%20153.8.0esr.dmg";
       locale = "rm";
       arch = "mac";
-      sha256 = "33120511ca547aee10dda3fc09ddca2c5d3a4e278b0134d7d6b4cfa69236c124";
+      sha256 = "55c2ea0bfc44d06911cb85ebc360139d6ebfbe7f3bf7b4c82364f3849b425d48";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/mac/ro/Thunderbird%20153.6.0esr.dmg";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/mac/ro/Thunderbird%20153.8.0esr.dmg";
       locale = "ro";
       arch = "mac";
-      sha256 = "711667a26d4911aab162b4e56f0deb758c0edcdb1a09e497eb69e1c456ae2141";
+      sha256 = "c774b82353c5fa2cf797032145ff27c409c7d12685878948511ccaf7483d3f2a";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/mac/ru/Thunderbird%20153.6.0esr.dmg";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/mac/ru/Thunderbird%20153.8.0esr.dmg";
       locale = "ru";
       arch = "mac";
-      sha256 = "a738ee4d12ecca5e39437646e29680847eccf2cbca89508c7469aa6da7321097";
+      sha256 = "8090c442eb401a8ef7aec3666eadc59c44122762c880d8756e33b7f5e957f392";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/mac/sk/Thunderbird%20153.6.0esr.dmg";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/mac/sk/Thunderbird%20153.8.0esr.dmg";
       locale = "sk";
       arch = "mac";
-      sha256 = "e09dfce9317ed14bfe4ad6d649e4987d067cd1aef78f087f70d724e059d818af";
+      sha256 = "18d4f339e740717e6d649635ad3e03cb49d60f3fa005840fc8968d7c0b1e3850";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/mac/sl/Thunderbird%20153.6.0esr.dmg";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/mac/sl/Thunderbird%20153.8.0esr.dmg";
       locale = "sl";
       arch = "mac";
-      sha256 = "0674ef3b060c6fda7386e90700f21a21032136fb28ddc751cfea13bebbe8392e";
+      sha256 = "6af63b30b5fe1d2dc9d8c755503ef4fd2566d77b170eeab3d76ca5361f9221ac";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/mac/sq/Thunderbird%20153.6.0esr.dmg";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/mac/sq/Thunderbird%20153.8.0esr.dmg";
       locale = "sq";
       arch = "mac";
-      sha256 = "ebde12ec7cafb430795fb0c67a59093bc37e01a47c3d045cf813ad1bb38e7b15";
+      sha256 = "c85ecbcd64c257f53eb187a3d107e25aa562bca48935bc2e9594fb32b1fc8b92";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/mac/sr/Thunderbird%20153.6.0esr.dmg";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/mac/sr/Thunderbird%20153.8.0esr.dmg";
       locale = "sr";
       arch = "mac";
-      sha256 = "5881690dd844c266ce1bd113af9feeeeb1df7392f05b51b5c7855a32e72d57f5";
+      sha256 = "cf2992522e1b2a9c77638b5637c036d4cca822b1a6b222881e1e153eab646bc3";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/mac/sv-SE/Thunderbird%20153.6.0esr.dmg";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/mac/sv-SE/Thunderbird%20153.8.0esr.dmg";
       locale = "sv-SE";
       arch = "mac";
-      sha256 = "69e256d12dd16ba0c03acdfaa6c034ebdca1a68b3a664c1118f7745e92813473";
+      sha256 = "207eb4f5d2c1ee3acc7a33d387dbfd37ebb4c024d3666dd22d56fd92a01e4958";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/mac/th/Thunderbird%20153.6.0esr.dmg";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/mac/th/Thunderbird%20153.8.0esr.dmg";
       locale = "th";
       arch = "mac";
-      sha256 = "b33f6034677371ffd1179120f1c25b24a177e0ed75811210c00be9e0df305a35";
+      sha256 = "d511728c337071cb90afbedcd2de87ff1489a3fca48274488ee59929603879f6";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/mac/tr/Thunderbird%20153.6.0esr.dmg";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/mac/tr/Thunderbird%20153.8.0esr.dmg";
       locale = "tr";
       arch = "mac";
-      sha256 = "c42b0d81752c7cd100e9dd60893cced4f058ae55a7eda9b74d4e86af3838cc20";
+      sha256 = "6be79db941d105580e05a26f656c9c8a67a2dc3c323d6ded598dba94525eb846";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/mac/uk/Thunderbird%20153.6.0esr.dmg";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/mac/uk/Thunderbird%20153.8.0esr.dmg";
       locale = "uk";
       arch = "mac";
-      sha256 = "a7623fd146d5a28a51ce335a0f973f767a5033114f17cde73db404f156001500";
+      sha256 = "97eef28f7e5267fadb52bc6a087e5d9220e41e162f9bfba27b2a59ae22dd26e5";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/mac/uz/Thunderbird%20153.6.0esr.dmg";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/mac/uz/Thunderbird%20153.8.0esr.dmg";
       locale = "uz";
       arch = "mac";
-      sha256 = "d588db06a00d463167aad8f9aabed076ba3e0833ae7adfc8f9f14045f494f948";
+      sha256 = "7c37d52875c50eab2670673f34e672258917e933fa88d9af34e0780d9a93cd26";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/mac/vi/Thunderbird%20153.6.0esr.dmg";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/mac/vi/Thunderbird%20153.8.0esr.dmg";
       locale = "vi";
       arch = "mac";
-      sha256 = "35c2a8b29b656a62a348d1d862dab5be8b17a565951633fbc6fff8da4fb430db";
+      sha256 = "b0fc413502a646a2c713d4f9ed54bdedeeedc76a79c967b6b794e327364c56fe";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/mac/zh-CN/Thunderbird%20153.6.0esr.dmg";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/mac/zh-CN/Thunderbird%20153.8.0esr.dmg";
       locale = "zh-CN";
       arch = "mac";
-      sha256 = "381bd968b59f296823e4f7781d3262bc480afae9e5105e3edf9ff0b2054e0651";
+      sha256 = "85993ee90b313006083e530cb76e0fb8707e3fdaa0de80d7d0bf3e247d5bda4d";
     }
     {
-      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.6.0esr/mac/zh-TW/Thunderbird%20153.6.0esr.dmg";
+      url = "https://archive.mozilla.org/pub/thunderbird/releases/153.8.0esr/mac/zh-TW/Thunderbird%20153.8.0esr.dmg";
       locale = "zh-TW";
       arch = "mac";
-      sha256 = "cdd3d90f993f33428eff43b9d75364271349d3dc3bd46be8af3b32ae8d4918c7";
+      sha256 = "f805eebd688226f881fbc8e3b35d7f7c43deec18d7e157be56bd101f235ebeb6";
     }
   ];
 }

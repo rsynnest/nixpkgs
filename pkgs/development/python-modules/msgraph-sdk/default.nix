@@ -16,14 +16,14 @@
 
 buildPythonPackage (finalAttrs: {
   pname = "msgraph-sdk";
-  version = "1.65.0";
+  version = "1.67.0";
   pyproject = true;
 
   src = fetchFromGitHub {
     owner = "microsoftgraph";
     repo = "msgraph-sdk-python";
     tag = "v${finalAttrs.version}";
-    hash = "sha256-wSRT77e0eGav4RAxkGAll4ALsNaXIVs2B10e2WIIPIg=";
+    hash = "sha256-/J93qyIdGcYssIxi986FusUzUFHW+9kHrCzGKWfSaAM=";
   };
 
   build-system = [ flit-core ];

@@ -14,14 +14,16 @@
   gnused,
   gnutar,
   gzip,
+  jq,
   libarchive,
+  openssl,
   python3,
   versionCheckHook,
   nix-update-script,
 }:
 rustPlatform.buildRustPackage (finalAttrs: {
   pname = "herdr-core";
-  version = "0.1.15";
+  version = "0.1.22";
 
   __structuredAttrs = true;
 
@@ -30,10 +32,10 @@ rustPlatform.buildRustPackage (finalAttrs: {
     repo = "herdr-core";
     tag = "v${finalAttrs.version}";
     fetchSubmodules = true;
-    hash = "sha256-v0BFg3FEBkaf8DDIEFCj5GAuiFnNmW2r2vaBa+csWyo=";
+    hash = "sha256-di4jTvmZrMnXCMBli18HCAAKmC23VaydWL1to87y2Ms=";
   };
 
-  cargoHash = "sha256-vd9qS9g9Fx49hadRlXq1y4OnVo+btZdAvynxk8nbC4c=";
+  cargoHash = "sha256-TeKSnj/87ABBPpiiU52p1XCTzkq0KueGSS4UJzdDbmY=";
 
   # zig.fetchDeps fails in the Darwin sandbox with CertificateBundleLoadFailure:
   # Zig reads its root certificates from the system keychains, which the
@@ -112,18 +114,29 @@ rustPlatform.buildRustPackage (finalAttrs: {
         --replace-fail 'run("sha256sum"' 'run("${lib.getExe' coreutils "sha256sum"}"' \
         --replace-fail '_ => "tar".into()' '_ => "${lib.getExe' libarchive "bsdtar"}".into()'
 
+      # A first start over SSH reads the login environment by having the
+      # login shell run /usr/bin/env, which the sandbox lacks.
+      substituteInPlace crates/herdr-core/src/platform/linux_login.rs \
+        --replace-fail '/usr/bin/env -0' '${lib.getExe' coreutils "env"} -0'
+
       # To set up a machine with the same OS and CPU, hc copies its own
       # binary there. This binary loads its libraries from /nix/store and
       # calls the tools pinned above, so the copy fails on any machine that
       # lacks those exact store paths. Every machine gets this version's
       # statically linked release build instead, as other CPUs already do.
       substituteInPlace crates/herdr-core/src/machines.rs \
-        --replace-fail 'let exe = if there == here {' 'let exe = if false {'
+        --replace-fail 'let bin = if there == here && (' 'let bin = if false && ('
 
-      # The tests use /var/tmp, which the sandbox lacks.
-      for f in crates/herdr-core/{src/platform/systemd.rs,src/remote/tests.rs,src/runtime/tests.rs,tests/common/mod.rs,tests/m1.rs}; do
-        substituteInPlace "$f" --replace-fail /var/tmp "$TMPDIR"
-      done
+      # These tests ignore HC_TEST_TMPDIR and use /var/tmp, which the sandbox
+      # lacks; drop this once https://github.com/herdrdev/herdr-core/pull/313 is released.
+      substituteInPlace crates/herdr-core/src/platform/systemd.rs \
+        --replace-fail 'Path::new("/var/tmp").join(format!("hc-policy-' 'crate::test_tmp().join(format!("hc-policy-'
+      substituteInPlace crates/herdr-core/src/remote/tests.rs \
+        --replace-fail 'std::path::PathBuf::from(format!("/var/tmp/hc-poll-{}"' 'crate::test_tmp().join(format!("hc-poll-{}"'
+
+      # The login environment tests use /bin/bash as the login shell.
+      substituteInPlace crates/herdr-core/tests/login_environment.rs \
+        --replace-fail '"/bin/bash"' '"${lib.getExe bash}"'
 
       # The fake ssh in the tests gives the other machine PATH=/usr/bin:/bin,
       # which the sandbox lacks.
@@ -148,8 +161,14 @@ rustPlatform.buildRustPackage (finalAttrs: {
   '';
 
   nativeCheckInputs = [
+    # One installer test runs install.sh with the build's PATH.
+    curl
     git
     python3
+    # tests/macos_distribution.rs runs the macOS release scripts against
+    # stub tools; the scripts also call these.
+    jq
+    openssl
   ];
 
   # The Darwin sandbox blocks what several tests need, such as localhost
@@ -157,15 +176,25 @@ rustPlatform.buildRustPackage (finalAttrs: {
   doCheck = !stdenv.hostPlatform.isDarwin;
 
   # postPatch makes hc download a release build for every machine it sets up,
-  # and these two tests try to set one up. The sandbox has no network.
+  # and these tests try to set one up. The sandbox has no network.
   checkFlags = [
     "--skip=a_box_without_hc_gets_this_one_when_you_say_yes"
     "--skip=a_machine_reached_through_any_command_works_like_one_over_ssh"
+    "--skip=interactive_add_uses_the_same_ssh_target_for_login_and_install"
+    # Mounts a noexec tmpfs with unshare and runs install.sh with /usr/bin/sh;
+    # the sandbox has neither.
+    "--skip=the_install_script_installs_when_the_temp_dir_cannot_execute"
+    # Stamps a token from the lower of the monotonic and boot clocks, but
+    # compares it with process starts on the boot clock; it fails on a machine
+    # that has been suspended for longer than it has been awake.
+    "--skip=sweep::tests::a_process_older_than_its_token_is_never_read"
   ];
 
   # Upstream CI's settings for slow runners: a test binary aborts after 30 s
   # otherwise, and one test checks a 50 ms timing a loaded builder can miss.
   preCheck = ''
+    # The tests put their scratch data in /var/tmp, which the sandbox lacks.
+    export HC_TEST_TMPDIR=$TMPDIR
     export HC_TEST_WATCHDOG_S=120
     export HC_TEST_SLOW_RUNNER=1
   '';

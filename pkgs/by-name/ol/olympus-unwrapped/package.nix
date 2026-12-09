@@ -22,9 +22,10 @@ let
 
   phome = "$out/lib/olympus";
   # The following variables are to be updated by the update script.
-  version = "26.10.30.01";
-  buildId = "5959"; # IMPORTANT: This line is matched with regex in update.sh.
-  rev = "60494698e7d0955b3bf747f91e4cd07a09135de3";
+  version = "26.12.01.03";
+  buildId = "6031"; # IMPORTANT: This line is matched with regex in update.sh.
+  rev = "5004e667c4a513073f0e3b3eb869f7664c57587f";
+  fullVersion = "${version}-nixos-${buildId}-${builtins.substring 0 5 rev}";
 in
 buildDotnetModule {
   pname = "olympus-unwrapped";
@@ -37,7 +38,7 @@ buildDotnetModule {
     owner = "EverestAPI";
     repo = "Olympus";
     fetchSubmodules = true; # Required. See upstream's README.
-    hash = "sha256-JU5d5x/Hp2zLh0rzRdeEx1MP5X+aXFnpGKf54NLCE58=";
+    hash = "sha256-Y7SRk9eHdsprkDDjllvdfkeSLYjHBPmEk0VIpcbEb6E=";
   };
 
   nativeBuildInputs = [
@@ -49,9 +50,12 @@ buildDotnetModule {
   executables = [ ];
   installPath = "${placeholder "out"}/lib/olympus/sharp";
 
-  # See the 'Dist: Update src/version.txt' step in azure-pipelines.yml from upstream.
+  # See the steps that replace 'SECRET DEV VERSION' and update src/version.txt
+  # in azure-pipelines.yml from upstream.
   preConfigure = ''
-    echo ${version}-nixos-${buildId}-${builtins.substring 0 5 rev} > src/version.txt
+    substituteInPlace sharp/Program.cs \
+      --replace-fail "SECRET DEV VERSION" "${fullVersion}"
+    echo ${fullVersion} > src/version.txt
   '';
 
   # The script find-love is hacked to use love from nixpkgs.

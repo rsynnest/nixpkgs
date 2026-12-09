@@ -7,10 +7,13 @@
   pkg-config,
   bzip2,
   openssl,
+  rust-jemalloc-sys,
   zstd,
 }:
 
 rustPlatform.buildRustPackage (finalAttrs: {
+  __structuredAttrs = true;
+
   pname = "boa";
   version = "0.22";
 
@@ -37,6 +40,7 @@ rustPlatform.buildRustPackage (finalAttrs: {
   buildInputs = [
     bzip2
     openssl
+    rust-jemalloc-sys
     zstd
   ];
 
